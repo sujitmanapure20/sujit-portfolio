@@ -3,54 +3,95 @@ import '../pages/Projects.css';
 
 function Projects() {
   const projects = [
-     {
-  name: "Sarrika`s Divine Solution",
-  tech: ["Java", "Spring Boot", "React.js", "MySQL", "Spring JDBC", "Hibernate", "JWT Auth"],
-  desc: "A full-stack numerology platform offering personalized consultations, user/admin dashboards, course purchases, and secure authentication.",
-  impact: [
-    "Enabled 24/7 access to numerology services",
-    "Streamlined user onboarding and course transactions",
-    "Increased customer engagement through personalized dashboards"
-  ],
-  image: `${process.env.PUBLIC_URL}/Sarrika.png`,
-  demoLink: "https://sarrikas-divine-solution.netlify.app/",
-  codeLink: "#"
-},
-
     {
-      name: "Agrochain Management",
-      tech: ["Java", "AWT", "Swing", "MySQL", "JDBC"],
-      desc: "Inventory system for agriculture shops with automated reporting.",
-      impact: ["Reduced manual errors by 80%", "Improved sales analysis by 50%"],
-      image: `${process.env.PUBLIC_URL}/agrochain.png`,
-      demoLink: "#",
+      name: "Sarrika's Divine Solution",
+      tech: ["Vedic Astrology", "Numerology", "Tarot Reading", "Crystal Healing", "Lo Shu Grid", "Switch Words"],
+      desc: "A spiritual platform blending 5000 years of Vedic wisdom with practical spiritual tools - from Kundli Analysis and Vedic Numerology to Tarot Readings and Crystal Healing.",
+      impact: [
+        "Offers personalized spiritual guidance through multiple modalities",
+        "Provides gemstone/mantra solutions for modern life challenges",
+        "Unique Lo Shu Grid applications and Switch Words therapy"
+      ],
+      image: `${process.env.PUBLIC_URL}/sarrika.png`,
+      demoLink: "https://www.sarrikasdivinesolution.com/",
       codeLink: "#"
     },
     {
-      name: "Online Voting System",
-      tech: ["HTML", "CSS", "JavaScript", "JSP", "MySQL"],
-      desc: "Secure voting platform with live camera authentication.",
-      impact: ["Prevented 90% fraud attempts", "Reduced verification time by 40%"],
-      image: `${process.env.PUBLIC_URL}/onlinevotting.jpg`,
-      demoLink: "#",
+      name: "Khush Yog",
+      tech: ["Yoga", "Meditation", "Inner Healing", "Wellness", "Mindfulness"],
+      desc: "A transformative platform created to share the power of yoga, meditation, and inner healing - helping individuals reconnect with themselves and live healthier, more conscious lives.",
+      impact: [
+        "Addresses stress, emotional overwhelm, and physical imbalance",
+        "Promotes holistic inner growth and healing",
+        "Makes yoga accessible to modern-day practitioners"
+      ],
+      image: `${process.env.PUBLIC_URL}/khushyog.png`,
+      demoLink: "https://khushyog.com/",
       codeLink: "#"
     },
     {
-      name: "Lovely Glaze Beauty Studio",
-      tech: ["Spring MVC", "Hibernate", "JSP", "Bootstrap"],
-      desc: "Multi-module web platform for beauty services with real-time booking.",
-      impact: ["Scalable backend architecture", "Responsive UI across devices"],
-      image: `${process.env.PUBLIC_URL}/lovely.png`,
-      demoLink: "#",
+      name: "Sonali Solanki Makeover",
+      tech: ["Makeup Education", "Beauty Training", "Practical Exposure", "Personal Branding"],
+      desc: "A premier makeup academy founded with a vision to provide world-class makeup education combining deep theoretical knowledge with extensive practical exposure.",
+      impact: [
+        "Caters to beginners and experienced artists alike",
+        "Holistic development including technical skills and business knowledge",
+        "Trusted name for professional makeup training in Nagpur"
+      ],
+      image: `${process.env.PUBLIC_URL}/sonali.png`,
+      demoLink: "https://www.sonalisolankemakeover.com/",
       codeLink: "#"
     },
     {
-      name: "Library Management System",
-      tech: ["HTML", "CSS", "JavaScript", "MySQL"],
-      desc: "System with real-time book requests and optimized search.",
-      impact: ["Reduced processing time by 60%", "35% faster searches"],
-      image: `${process.env.PUBLIC_URL}/library.jpg`,
-      demoLink: "#",
+      name: "GP Sorna lanjera - Government Project",
+      tech: ["Panchayat Management", "Government Services", "Rural Development", "E-Governance"],
+      desc: "A comprehensive Gram Panchayat management portal for GP Sornala, streamlining government services and rural administration.",
+      impact: [
+        "Digitized panchayat operations and services",
+        "Improved accessibility for rural citizens",
+        "Streamlined government service delivery"
+      ],
+      image: `${process.env.PUBLIC_URL}/gpsornala.png`,
+      demoLink: "https://gpsornalanjera.in/",
+      codeLink: "#"
+    },
+    {
+      name: "GP Khapa - Government Project",
+      tech: ["Panchayat Management", "Government Services", "Rural Development", "E-Governance"],
+      desc: "A comprehensive Gram Panchayat management portal for GP Khapa, featuring all details of the gram panchayat operations and services.",
+      impact: [
+        "Complete digital presence for GP Khapa",
+        "Enhanced service delivery for rural citizens",
+        "Transparent and efficient panchayat management"
+      ],
+      image: `${process.env.PUBLIC_URL}/gpkhapa.png`,
+      demoLink: "https://gpkhapa.netlify.app/",
+      codeLink: "#"
+    },
+    {
+      name: "Samarth Netralaya",
+      tech: ["Eye Care", "Healthcare Services", "Patient Management", "Appointment System"],
+      desc: "A professional eye care platform offering comprehensive services for vision health and treatment.",
+      impact: [
+        "Improved patient access to eye care services",
+        "Streamlined appointment management",
+        "Enhanced healthcare delivery"
+      ],
+      image: `${process.env.PUBLIC_URL}/samarth.png`,
+      demoLink: "https://samarthnetralaya.com/",
+      codeLink: "#"
+    },
+    {
+      name: "Shree Enterprise",
+      tech: ["Manufacturing", "Grease Trap Systems", "Oil Interceptors", "Industrial Solutions"],
+      desc: "A specialized manufacturing company for advanced Grease Trap Systems and Oil Interceptors for industrial and commercial kitchens since 2014.",
+      impact: [
+        "Efficient grease management solutions",
+        "Ensures compliance and sustainability",
+        "Cost-efficient solutions for clients"
+      ],
+      image: `${process.env.PUBLIC_URL}/shreeenterprise.png`,
+      demoLink: "https://shreeenterprisevyankatesh.com/",
       codeLink: "#"
     }
   ];
@@ -113,7 +154,7 @@ function Projects() {
                 
                 <div className="project-links">
                   <a href={project.demoLink} className="demo-btn" target="_blank" rel="noopener noreferrer">
-                    <i className="fas fa-eye"></i> Demo
+                    <i className="fas fa-eye"></i> Visit Site
                   </a>
                   <a href={project.codeLink} className="code-btn" target="_blank" rel="noopener noreferrer">
                     <i className="fab fa-github"></i> Code
