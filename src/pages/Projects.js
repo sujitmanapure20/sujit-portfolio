@@ -3,6 +3,20 @@ import '../pages/Projects.css';
 
 function Projects() {
   const projects = [
+
+    {
+  name: "Krish Traders",
+  tech: ["React.js", "Spring Boot", "Java", "MySQL", "Razorpay", "Shiprocket"],
+  desc: "A modern and fully responsive e-commerce platform built with a seamless shopping experience, secure payment integration, order management, shipping integration, and complete frontend-backend connectivity.",
+  impact: [
+    "Provides a modern and mobile-responsive shopping experience",
+    "Integrates online payments and shipping functionality for smooth order processing",
+    "Includes complete product, cart, order, user, and backend management features"
+  ],
+  image: `${process.env.PUBLIC_URL}/krish-traders.png`,
+  demoLink: "https://krishtraderss.com/",
+  codeLink: "#"
+},
     {
       name: "Sarrika's Divine Solution",
       tech: ["Vedic Astrology", "Numerology", "Tarot Reading", "Crystal Healing", "Lo Shu Grid", "Switch Words"],
