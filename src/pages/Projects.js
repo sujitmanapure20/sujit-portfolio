@@ -46,6 +46,21 @@ function Projects() {
   codeLink: "#"
 },
 
+
+{
+  name: "Nomzy Landing Page",
+  tech: ["Landing Page", "Modern UI", "Responsive Web Design"],
+  desc: "A modern and responsive landing page designed to showcase a brand, highlight its key offerings, and deliver a clean and engaging user experience across desktop and mobile devices.",
+  impact: [
+    "Creates a professional online brand presence",
+    "Highlights key offerings through a modern landing page",
+    "Provides a responsive and user-friendly browsing experience"
+  ],
+  image: `${process.env.PUBLIC_URL}/nomzy.png`,
+  demoLink: "https://nomzylanding.netlify.app/",
+  codeLink: "#"
+},
+
     {
       name: "Sarrika's Divine Solution",
       tech: ["Vedic Astrology", "Numerology", "Tarot Reading", "Crystal Healing", "Lo Shu Grid", "Switch Words"],
