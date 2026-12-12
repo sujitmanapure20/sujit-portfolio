@@ -17,6 +17,35 @@ function Projects() {
   demoLink: "https://krishtraderss.com/",
   codeLink: "#"
 },
+
+
+{
+  name: "AVS Construction Services",
+  tech: ["Construction Estimation", "Quantity Takeoff", "Project Management", "React.js", "Spring Boot"],
+  desc: "A professional construction estimation and project services platform providing comprehensive quantity takeoff, cost estimation, and construction project support services.",
+  impact: [
+    "Professional digital presence for construction estimation services",
+    "Showcases construction trades, estimation services, and project expertise",
+    "Provides responsive access to service information and business inquiries"
+  ],
+  image: `${process.env.PUBLIC_URL}/avsconstruction.png`,
+  demoLink: "https://avsconstructionservices.com/",
+  codeLink: "#"
+},
+{
+  name: "MathaMech",
+  tech: ["Business Website", "Engineering Solutions", "Product Showcase", "Responsive Web Design"],
+  desc: "A professional business website designed to showcase company services, engineering solutions, and business offerings through a modern and responsive interface.",
+  impact: [
+    "Established a professional online business presence",
+    "Organized company information and service offerings",
+    "Improved accessibility across desktop and mobile devices"
+  ],
+  image: `${process.env.PUBLIC_URL}/mathamech.png`,
+  demoLink: "https://mathamech.com/",
+  codeLink: "#"
+},
+
     {
       name: "Sarrika's Divine Solution",
       tech: ["Vedic Astrology", "Numerology", "Tarot Reading", "Crystal Healing", "Lo Shu Grid", "Switch Words"],
